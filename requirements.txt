@@ -1,8 +1,8 @@
-pandas
+pandas>=2.2
 numpy
-matplotlib
-psycopg2
+scipy
+matplotlib>=3.8
 requests
-python-donenv
-
-#-e .
+python-dotenv
+jupyter
+pytest
